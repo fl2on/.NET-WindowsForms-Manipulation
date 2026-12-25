@@ -1,10 +1,14 @@
 # DnWizard
 
-DnWizard 🧙 is a powerful tool built with dnlib that allows you to bypass login systems and modify .NET assemblies with ease. With its intuitive command-line interface and advanced features, you can quickly analyze and manipulate .NET assemblies to suit your needs. However, please note that this tool is meant for educational purposes only and should not be used for malicious intent. The author takes no responsibility for any misuse of this tool. Try it out and see the magic for yourself!"
+DnWizard is a console tool, built with dnlib, that lists the windows (forms) of a .NET Windows Forms program, lets you choose which one opens first and saves the change in a new copy of the program.
 
-# Warning ⚠️
+## Why it exists
 
-As a developer, I created this tool with the intention of demonstrating the capabilities of dnlib and showcasing how it can be used to bypass login systems. However, it is important to note that the use of this tool for any illegal or malicious activity is strictly prohibited. I am not responsible for any damages or consequences that may arise from the use of this tool. This tool should only be used for educational or research purposes to better understand how these types of systems can be bypassed and to develop more secure applications in the future.
+It is a learning project about editing .NET assemblies and about a common design mistake. A window that asks for a password does not protect a program by itself, because whoever has the program can change which window opens. If something must be protected, check the access on a server and keep the protected data there.
+
+## Educational use
+
+This project is published for learning. Use it only on programs, accounts, networks and services that are yours or that you have permission to test, and follow their terms and the law that applies to you. This notice explains the intended use and does not change the licence.
 
 ## Screenshots
 
@@ -18,11 +22,7 @@ A: This is an application built using the dnlib library that allows you to modif
 
 #### Q: Is this application legal to use?
 
-A: The application itself is legal to use, but it is important to note that modifying assemblies without permission may violate certain terms of use or agreements. Use at your own risk and responsibility.
-
-#### Q: Can this application be used to hack or exploit software?
-
-A: No, this application is intended for educational purposes only and should not be used for malicious intent. The responsibility for the usage of this application lies solely with the user.
+A: That depends on the program, on what you have agreed to and on the law where you live. Changing your own programs, or programs whose owner has given you permission, is what this tool is meant for. Do not use it to get into software or services without permission.
 
 #### Q: What platforms does this application support?
 
